@@ -122,40 +122,6 @@ img {
   display: block;
 }
 
-/* Editorial Top Masthead Strip */
-.masthead-strip {
-  width: 100%;
-  background: var(--bg-canvas);
-  border-bottom: 1px solid var(--border-fine);
-  padding: 8px 0;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  color: var(--text-muted);
-  text-transform: uppercase;
-}
-
-.masthead-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.masthead-status-indicator {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-}
-
-.status-dot-active {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background-color: var(--accent-cobalt);
-  box-shadow: 0 0 0 2px rgba(15, 56, 232, 0.2);
-}
-
 /* ==========================================================================
    NAVIGATION BAR
    ========================================================================== */
@@ -2008,10 +1974,6 @@ img {
 @media (max-width: 768px) {
   :root {
     --nav-height: 64px;
-  }
-
-  .masthead-strip {
-    display: none;
   }
 
   .nav-links {

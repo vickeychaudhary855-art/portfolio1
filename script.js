@@ -45,11 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const heroStatus = document.getElementById('heroStatusText');
     const heroIntro = document.getElementById('heroIntroText');
     const curatorStrip = document.getElementById('heroCuratorStrip');
-    const mastheadStatus = document.getElementById('mastheadStatusText');
 
-    if (mastheadStatus && data.personal && data.personal.statusBadge) {
-      mastheadStatus.textContent = data.personal.statusBadge;
-    }
     if (heroStatus && data.personal && data.personal.statusBadge) {
       heroStatus.textContent = data.personal.statusBadge;
     }
