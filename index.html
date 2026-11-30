@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vickey Chaudhary — Software Engineering Portfolio & S&AI Contributions</title>
+  <meta name="description" content="Official portfolio of Vickey Chaudhary — First-Year Computer Science undergraduate at Newton School of Technology (ADPU). Demonstrating systems programming, S&AI open-source deep learning verification contributions, and technical projects.">
+  <meta name="author" content="Vickey Chaudhary">
+  
+  <!-- Favicon Monogram SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='4' fill='%23141413'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='serif' font-weight='800' font-size='46' fill='%23FAF8F5'>VC</text></svg>">
+
+  <!-- Google Fonts: Editorial Serif + Neutral Grotesk + Precision Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;0,900;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Decoupled Portfolio Content Store -->
+  <script src="data/portfolio-data.js"></script>
+  <script>if(typeof window.PORTFOLIO_DATA==="undefined"){document.write('<script src="portfolio-data.js"><\/script>');}</script>
+</head>
+<body>
+  <!-- Editorial Top Masthead Strip -->
+  <div class="masthead-strip">
+    <div class="container masthead-inner">
+      <span>VOL. 01 // NEWTON SCHOOL OF TECHNOLOGY — PUNE, INDIA</span>
+      <div class="masthead-status-indicator">
+        <span class="status-dot-active"></span>
+        <span id="mastheadStatusText">First-Year B.Tech CSE (ADPU) • URN: E26B07F0545</span>
+      </div>
+      <span>ACADEMIC YEAR 2026–2030</span>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-brand" aria-label="Vickey Chaudhary Home">
+        <span class="nav-monogram-badge">VC</span>
+        <div class="brand-text-wrap">
+          <span class="brand-title">Vickey Chaudhary</span>
+          <span class="brand-subtitle">Software Engineering</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#sai-contributions" class="nav-link">S&AI Contributions</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Quick Action & Mobile Toggle -->
+      <div class="nav-cta-wrapper">
+        <a href="#contact" class="btn-nav-touch">
+          <span>Inquiries</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION (ASYMMETRIC EDITORIAL COVER) -->
+    <section class="hero-section" id="home">
+      <div class="container">
+        
+        <div class="hero-cover-layout">
+          <!-- Editorial Typography Column -->
+          <div class="hero-editorial-content">
+            <span class="editorial-kicker-pill" id="heroStatusText">
+              First-Year Computer Science Student • Newton School of Technology
+            </span>
+
+            <p class="editorial-salutation">Academic Portfolio // Software Engineering & Systems</p>
+
+            <h1 class="editorial-name-title">
+              VICKEY <span class="serif-italic-accent">CHAUDHARY</span>
+            </h1>
+
+            <div class="editorial-role-strap">
+              <span class="editorial-strap-rule"></span>
+              <h2 class="editorial-role-text">Aspiring Software Engineer & Developer</h2>
+            </div>
+
+            <p class="editorial-intro-p" id="heroIntroText">
+              First-year Computer Science undergraduate at Newton School of Technology (ADPU, Pune). Author of 10 verified pull requests for the S&AI open-source deep learning repository, builder of systems projects in Python and TypeScript, and focused on reproducible software engineering.
+            </p>
+
+            <!-- Actions Row -->
+            <div class="hero-actions-row">
+              <a href="#sai-contributions" class="btn btn-solid-ink">
+                <span>View S&AI Pull Requests (10)</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+
+              <a href="#projects" class="btn btn-outlined-ink">
+                <span>Featured Projects</span>
+              </a>
+
+              <a href="#contact" class="btn btn-outlined-ink">
+                <span>Contact Channels</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Editorial Cinematic Portrait Frame -->
+          <div class="hero-portrait-column">
+            <div class="portrait-frame-editorial">
+              <div class="portrait-image-crop">
+                <img src="vickey-portrait.png" alt="Vickey Chaudhary — Aspiring Software Engineer" class="portrait-img-element" width="800" height="800" loading="eager">
+                <span class="portrait-plate-badge">PLATE 01</span>
+              </div>
+              <div class="portrait-caption-row">
+                <span class="caption-primary">Vickey Chaudhary</span>
+                <span>Pune, Maharashtra, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curatorial Metadata Index Strip -->
+        <div class="hero-curator-strip" id="heroCuratorStrip">
+          <div class="curator-cell">
+            <div class="curator-meta-row">
+              <span class="curator-num">01 //</span>
+              <span>DISCIPLINE</span>
+            </div>
+            <span class="curator-val">Systems & ML Pipelines</span>
+          </div>
+
+          <div class="curator-cell">
+            <div class="curator-meta-row">
+              <span class="curator-num">02 //</span>
+              <span>ACADEMICS</span>
+            </div>
+            <span class="curator-val">Newton School of Tech (ADPU)</span>
+          </div>
+
+          <div class="curator-cell">
+            <div class="curator-meta-row">
+              <span class="curator-num">03 //</span>
+              <span>S&AI PRS</span>
+            </div>
+            <span class="curator-val">10 Verified Contributions</span>
+          </div>
+
+          <div class="curator-cell">
+            <div class="curator-meta-row">
+              <span class="curator-num">04 //</span>
+              <span>LOCATION</span>
+            </div>
+            <span class="curator-val">Pune, Maharashtra, India</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 01: ABOUT ME SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        
+        <div class="editorial-section-header">
+          <span class="section-issue-tag">01 // ABOUT ME</span>
+          <h2 class="section-editorial-title">ACADEMIC BACKGROUND & OBJECTIVES</h2>
+          <div class="section-title-rule"></div>
+        </div>
+
+        <div class="about-monograph-layout">
+          <!-- Monograph Body Sheet -->
+          <div class="monograph-sheet">
+            <span class="monograph-lead" id="aboutLeadText">
+              I am a first-year undergraduate student pursuing a Bachelor of Technology (B.Tech) in Computer Science & Technology (Class of 2026–2030, Enrollment No: E26B07F0545) at Newton School of Technology, Ajeenkya DY Patil University, Pune.
+            </span>
+
+            <div class="monograph-paragraphs-stack" id="aboutParagraphs">
+              <p class="monograph-body-p">
+                I am a first-year undergraduate student pursuing a Bachelor of Technology (B.Tech) in Computer Science & Technology (Class of 2026–2030, Enrollment No: E26B07F0545) at Newton School of Technology, Ajeenkya DY Patil University, Pune.
+              </p>
+              <p class="monograph-body-p">
+                My technical focus centers on systems programming, Python and TypeScript development, algorithmic problem solving, and building data validation and reproducibility pipelines for machine learning workflows.
+              </p>
+              <p class="monograph-body-p">
+                Through hands-on open-source contributions—including authoring 10 deep learning verification pipelines in the S&AI ecosystem—I build reliable, reproducible software and peeled back abstractions like Git internals and n-gram language models from scratch.
+              </p>
+              <p class="monograph-body-p">
+                My professional objective is to secure software engineering internships and technical roles where I can contribute to backend systems, developer tooling, and applied machine learning infrastructure.
+              </p>
+            </div>
+
+            <!-- Quick Academic & Career Facts Grid -->
+            <div class="about-facts-grid">
+              <div class="about-fact-card">
+                <span class="about-fact-label">Degree Program</span>
+                <span class="about-fact-value">B.Tech Computer Science & Tech</span>
+              </div>
+              <div class="about-fact-card">
+                <span class="about-fact-label">Academic Standing</span>
+                <span class="about-fact-value">1st Year (2026–2030) • URN: E26B07F0545</span>
+              </div>
+              <div class="about-fact-card">
+                <span class="about-fact-label">Technical Focus</span>
+                <span class="about-fact-value">Systems, ML Pipelines, Python & TS</span>
+              </div>
+              <div class="about-fact-card">
+                <span class="about-fact-label">Professional Objectives</span>
+                <span class="about-fact-value">SWE Internships & Infrastructure Roles</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Curatorial Principles Aside Sheet -->
+          <div class="principles-sheet">
+            <div class="principles-sheet-header">
+              <span class="principles-strap-num">ENGINEERING TENETS</span>
+              <h3 class="principles-strap-title">Guiding Principles</h3>
+            </div>
+
+            <div class="principles-list-stack" id="aboutPrinciplesList">
+              <div class="principle-entry">
+                <div class="principle-entry-header">
+                  <span class="principle-entry-num">01 //</span>
+                  <h3 class="principle-entry-title">Rigorous Data Contracts</h3>
+                </div>
+                <p class="principle-entry-desc">Enforcing strict input schema validation, deterministic split isolation, and numerical tolerance checks before runtime.</p>
+              </div>
+
+              <div class="principle-entry">
+                <div class="principle-entry-header">
+                  <span class="principle-entry-num">02 //</span>
+                  <h3 class="principle-entry-title">From-Scratch Understanding</h3>
+                </div>
+                <p class="principle-entry-desc">Peeling back opaque abstractions—implementing Git's loose object store and n-gram probability matrices by hand.</p>
+              </div>
+
+              <div class="principle-entry">
+                <div class="principle-entry-header">
+                  <span class="principle-entry-num">03 //</span>
+                  <h3 class="principle-entry-title">Open-Source Verifiability</h3>
+                </div>
+                <p class="principle-entry-desc">Maintaining clear git commit histories, reproducible test fixtures, and publicly verifiable pull requests.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 02: TECHNICAL SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        
+        <div class="editorial-section-header">
+          <span class="section-issue-tag">02 // REPERTOIRE</span>
+          <h2 class="section-editorial-title">CATEGORIZED TECHNICAL SKILLS</h2>
+          <div class="section-title-rule"></div>
+          <p class="section-editorial-desc">
+            Categorized competencies where every skill directly links to production code, test suites, or open-source pull requests demonstrating applied experience.
+          </p>
+        </div>
+
+        <div class="skills-categories-grid" id="skillsCategoriesGrid">
+
+    <div class="skill-category-card">
+      <div class="skill-category-header">
+        <h3 class="skill-category-title">Programming Languages</h3>
+        <span class="skill-category-count">[ 5 items ]</span>
+      </div>
+      <div class="skills-items-stack">
+        
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Python 3</span>
+        <span class="skill-item-level">Proficient Practice</span>
+      </div>
+      <p class="skill-item-detail">Object modeling, hashing, binary serialization, struct parsing, and unit testing.</p>
+      <a href="https://github.com/vickeychaudhary855-art/minigit" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Python 3"><span>↗ Evidence: minigit & S&AI Tasks R42-T031–T040</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">TypeScript</span>
+        <span class="skill-item-level">Applied Development</span>
+      </div>
+      <p class="skill-item-detail">Type-safe interfaces, statistical tokenization state, and React event architectures.</p>
+      <a href="https://github.com/vickeychaudhary855-art/perplexity_bigram/blob/main/src/App.tsx" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for TypeScript"><span>↗ Evidence: Perplexity AI Bigram Keyboard</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">JavaScript (ES6+)</span>
+        <span class="skill-item-level">Working Knowledge</span>
+      </div>
+      <p class="skill-item-detail">DOM manipulation, decoupled data store hydration, async clipboard API, and WCAG AA accessibility.</p>
+      <a href="https://github.com/vickeychaudhary855-art/portfolio1/blob/main/script.js" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for JavaScript (ES6+)"><span>↗ Evidence: Portfolio Engine (script.js)</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">HTML5 & Semantic Web</span>
+        <span class="skill-item-level">Working Knowledge</span>
+      </div>
+      <p class="skill-item-detail">Semantic document structure, aria landmarks, accessible interactive dialogs, and SVG iconography.</p>
+      <a href="https://github.com/vickeychaudhary855-art/portfolio1/blob/main/index.html" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for HTML5 & Semantic Web"><span>↗ Evidence: Portfolio Structure (index.html)</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Modern CSS3</span>
+        <span class="skill-item-level">Working Knowledge</span>
+      </div>
+      <p class="skill-item-detail">CSS custom properties, CSS Grid, Flexbox, media queries, print styles, and responsive editorial layout.</p>
+      <a href="https://github.com/vickeychaudhary855-art/portfolio1/blob/main/style.css" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Modern CSS3"><span>↗ Evidence: Design System (style.css)</span></a>
+    </div>
+  
+      </div>
+    </div>
+  
+
+    <div class="skill-category-card">
+      <div class="skill-category-header">
+        <h3 class="skill-category-title">Frameworks & Web Technologies</h3>
+        <span class="skill-category-count">[ 4 items ]</span>
+      </div>
+      <div class="skills-items-stack">
+        
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">React 19</span>
+        <span class="skill-item-level">Applied Practice</span>
+      </div>
+      <p class="skill-item-detail">Component hierarchy, state-driven virtual keyboard layout, and real-time suggestion rendering.</p>
+      <a href="https://github.com/vickeychaudhary855-art/perplexity_bigram/blob/main/package.json" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for React 19"><span>↗ Evidence: Perplexity Bigram Keyboard</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Tailwind CSS 3.4</span>
+        <span class="skill-item-level">Applied Practice</span>
+      </div>
+      <p class="skill-item-detail">Utility-first typography, fluid layouts, custom color tokens, and responsive mobile adaptations.</p>
+      <a href="https://github.com/vickeychaudhary855-art/perplexity_bigram/blob/main/tailwind.config.js" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Tailwind CSS 3.4"><span>↗ Evidence: Perplexity Bigram Layout</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Vite 6 Tooling</span>
+        <span class="skill-item-level">Applied Practice</span>
+      </div>
+      <p class="skill-item-detail">Fast HMR, module bundling, modern build targets, and dev server configurations.</p>
+      <a href="https://github.com/vickeychaudhary855-art/perplexity_bigram/blob/main/vite.config.ts" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Vite 6 Tooling"><span>↗ Evidence: Vite Configuration (vite.config.ts)</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Deep Learning Pipelines (PyTorch)</span>
+        <span class="skill-item-level">Coursework & Labs</span>
+      </div>
+      <p class="skill-item-detail">CNN architectures, autoencoders, spectrogram analysis, and bounded forward/backward training steps.</p>
+      <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/66" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Deep Learning Pipelines (PyTorch)"><span>↗ Evidence: S&AI Lab Task R42-T036</span></a>
+    </div>
+  
+      </div>
+    </div>
+  
+
+    <div class="skill-category-card">
+      <div class="skill-category-header">
+        <h3 class="skill-category-title">Systems & Machine Learning Engineering</h3>
+        <span class="skill-category-count">[ 5 items ]</span>
+      </div>
+      <div class="skills-items-stack">
+        
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Data Contracts & Schema Validation</span>
+        <span class="skill-item-level">Applied Practice</span>
+      </div>
+      <p class="skill-item-detail">Strict per-record schema validators catching corrupted inputs and malformed pixel dimensions.</p>
+      <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/61" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Data Contracts & Schema Validation"><span>↗ Evidence: S&AI Task R42-T031 (PR #61)</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Split Leakage Prevention</span>
+        <span class="skill-item-level">Applied Practice</span>
+      </div>
+      <p class="skill-item-detail">Deterministic split manifests guaranteeing disjoint train/val/test splits preserving group isolation.</p>
+      <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/62" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Split Leakage Prevention"><span>↗ Evidence: S&AI Task R42-T032 (PR #62)</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Saved Pipelines & Safe JSON Serialization</span>
+        <span class="skill-item-level">Applied Practice</span>
+      </div>
+      <p class="skill-item-detail">Safe JSON parameter storage eliminating insecure pickle vulnerabilities with 1e-6 numerical tolerance checks.</p>
+      <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/70" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Saved Pipelines & Safe JSON Serialization"><span>↗ Evidence: S&AI Task R42-T040 (PR #70)</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Statistical NLP (n-gram Modeling)</span>
+        <span class="skill-item-level">Applied Practice</span>
+      </div>
+      <p class="skill-item-detail">Laplace-smoothed bigram/trigram probabilistic transition matrices and Levenshtein distance autocorrect.</p>
+      <a href="https://github.com/vickeychaudhary855-art/perplexity_bigram" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Statistical NLP (n-gram Modeling)"><span>↗ Evidence: Perplexity Bigram Model Engine</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Git Internals & Content Hashing</span>
+        <span class="skill-item-level">Applied Practice</span>
+      </div>
+      <p class="skill-item-detail">SHA-1 content addressing, zlib loose object storage, tree DAGs, and binary index file parsing.</p>
+      <a href="https://github.com/vickeychaudhary855-art/minigit" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Git Internals & Content Hashing"><span>↗ Evidence: minigit Repository Engine</span></a>
+    </div>
+  
+      </div>
+    </div>
+  
+
+    <div class="skill-category-card">
+      <div class="skill-category-header">
+        <h3 class="skill-category-title">Developer Tools & Testing Practices</h3>
+        <span class="skill-category-count">[ 4 items ]</span>
+      </div>
+      <div class="skills-items-stack">
+        
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Git & Collaborative Pull Requests</span>
+        <span class="skill-item-level">Coursework & Open Source</span>
+      </div>
+      <p class="skill-item-detail">Feature branching, conflict resolution, atomic commits, pull request documentation, and peer review.</p>
+      <a href="https://github.com/S-AI-Projects/DL-Simplified/pulls?q=is:pr+author:vickeychaudhary855-art" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Git & Collaborative Pull Requests"><span>↗ Evidence: S-AI-Projects 10 PRs Hub</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Automated Unit Testing (unittest / pytest)</span>
+        <span class="skill-item-level">Applied Practice</span>
+      </div>
+      <p class="skill-item-detail">Deterministic test suites, edge case assertion, synthetic test fixtures, and CPU-bounded execution.</p>
+      <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/64" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Automated Unit Testing (unittest / pytest)"><span>↗ Evidence: S&AI Task R42-T034 (PR #64)</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Synthetic Fixture Design & Perturbation Tests</span>
+        <span class="skill-item-level">Applied Practice</span>
+      </div>
+      <p class="skill-item-detail">Crafting deterministic test fixtures with declared IDs to evaluate model robustness under permutation.</p>
+      <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/69" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Synthetic Fixture Design & Perturbation Tests"><span>↗ Evidence: S&AI Task R42-T039 (PR #69)</span></a>
+    </div>
+  
+    <div class="skill-item-row">
+      <div class="skill-item-top">
+        <span class="skill-item-name">Technical Specification & Documentation</span>
+        <span class="skill-item-level">Applied Practice</span>
+      </div>
+      <p class="skill-item-detail">Writing comprehensive READMEs, usage contracts, mathematical explanations, and architecture guides.</p>
+      <a href="https://github.com/vickeychaudhary855-art/minigit/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify applied code for Technical Specification & Documentation"><span>↗ Evidence: minigit Architecture README</span></a>
+    </div>
+  
+      </div>
+    </div>
+  
+</div>
+</div>
+</section>
+
+    <!-- 03: S&AI OPEN-SOURCE CONTRIBUTIONS (HIGHEST WEIGHT SECTION - 3 MARKS) -->
+    <section class="section sai-contributions-section" id="sai-contributions">
+      <div class="container">
+        
+        <div class="editorial-section-header">
+          <span class="section-issue-tag">03 // COURSE CONTRIBUTIONS</span>
+          <h2 class="section-editorial-title">S&AI OPEN-SOURCE CONTRIBUTIONS</h2>
+          <div class="section-title-rule"></div>
+          <p class="section-editorial-desc">
+            Verified pull requests submitted to the official course repository <code>S-AI-Projects/DL-Simplified</code>. Each entry details the unique Task ID, code modifications, technical rationale, and test verification evidence.
+          </p>
+        </div>
+
+        <!-- Repository Metadata Banner -->
+        <div class="sai-meta-banner">
+          <div class="sai-banner-top">
+            <div class="sai-banner-title-group">
+              <h3>S-AI-Projects / DL-Simplified</h3>
+              <p>Deep Learning Verification, Schema Contracts, Perturbation Invariance & Serialization Labs</p>
+            </div>
+            <div class="sai-stats-pill-row">
+              <span class="sai-stat-pill pill-cobalt">10 / 10 PRs Verified</span>
+              <span class="sai-stat-pill">Student: Vickey Chaudhary</span>
+              <span class="sai-stat-pill">URN: E26B07F0545</span>
+            </div>
+          </div>
+
+          <div class="sai-repo-links-grid">
+            <a href="https://github.com/S-AI-Projects/DL-Simplified" target="_blank" rel="noopener noreferrer" class="sai-repo-link-item">
+              <div class="sai-repo-item-meta">
+                <span class="sai-repo-role-tag">Upstream Base Repository</span>
+                <span class="sai-repo-name-text">S-AI-Projects / DL-Simplified</span>
+              </div>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+
+            <a href="https://github.com/vickeychaudhary855-art/DL-Simplified" target="_blank" rel="noopener noreferrer" class="sai-repo-link-item">
+              <div class="sai-repo-item-meta">
+                <span class="sai-repo-role-tag">Student Fork Repository</span>
+                <span class="sai-repo-name-text">vickeychaudhary855-art / DL-Simplified</span>
+              </div>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+
+            <a href="https://github.com/S-AI-Projects/DL-Simplified/pulls?q=is:pr+author:vickeychaudhary855-art" target="_blank" rel="noopener noreferrer" class="sai-repo-link-item">
+              <div class="sai-repo-item-meta">
+                <span class="sai-repo-role-tag">GitHub Filter Query</span>
+                <span class="sai-repo-name-text">author:vickeychaudhary855-art</span>
+              </div>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Task Filter Bar -->
+        <div class="sai-filter-bar">
+          <div class="sai-filter-tabs">
+            <button type="button" class="sai-filter-btn active" data-category="all">All Tasks (10)</button>
+            <button type="button" class="sai-filter-btn" data-category="Data Contract">Data Contracts</button>
+            <button type="button" class="sai-filter-btn" data-category="Split Leakage">Split Isolation</button>
+            <button type="button" class="sai-filter-btn" data-category="Baseline">Baselines & Metrics</button>
+            <button type="button" class="sai-filter-btn" data-category="Smoke">CI/CD Smoke</button>
+            <button type="button" class="sai-filter-btn" data-category="Robustness">Robustness & Invariance</button>
+            <button type="button" class="sai-filter-btn" data-category="Serialization">Safe Serialization</button>
+          </div>
+
+          <div class="sai-search-box">
+            <svg class="sai-search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="text" id="saiSearchInput" class="sai-search-input" placeholder="Search tasks by ID, title, or topic..." aria-label="Search S&AI tasks">
+          </div>
+        </div>
+
+        <!-- S&AI Tasks Grid (Hydrated by script.js) -->
+        <div class="sai-tasks-grid" id="saiTasksGrid">
+
+    <article class="sai-task-card" id="task-r42-t031">
+      <div class="sai-task-header-row">
+        <span class="sai-task-id-badge">R42-T031</span>
+        <span class="sai-pr-num-pill">PR #61</span>
+      </div>
+
+      <span class="sai-category-tag">Data Contract & Schema</span>
+
+      <h3 class="sai-task-title">Validate the data contract: Kuzushiji-MNIST – CNN</h3>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Code Modifications</span>
+        <ul class="sai-changes-list"><li class="sai-change-item">Created `course-labs/r42-t031/pipeline.py` with core dataset contract implementation.</li><li class="sai-change-item">Added synthetic fixture in `course-labs/r42-t031/fixture_data.json` with declared record and group IDs.</li><li class="sai-change-item">Implemented unit tests in `course-labs/r42-t031/test_pipeline.py` covering valid inputs and failure cases.</li><li class="sai-change-item">Documented component usage and contract limits in `course-labs/r42-t031/README.md` and linked from repository root.</li><li class="sai-change-item">Saved test execution evidence in `work/R42-T031/check_results.json`.</li></ul>
+      </div>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Technical Rationale</span>
+        <div class="sai-rationale-box">Deep learning models frequently fail in opaque ways or silently degrade when corrupted, malformed, or missing input fields enter training pipelines. A strict upfront schema validator intercepts corrupt records with explicit diagnostics, preventing bad data from entering the tensor pipeline.</div>
+      </div>
+
+      <div class="sai-verification-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>Verified: Passed local unittests & test fixture</span>
+      </div>
+
+      <div class="sai-task-footer">
+        <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/61" target="_blank" rel="noopener noreferrer" class="sai-pr-action-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          <span>View Pull Request #61</span>
+        </a>
+        <span class="sai-branch-pill">student/e26b07f0545/R42-T031</span>
+      </div>
+    </article>
+  
+
+    <article class="sai-task-card" id="task-r42-t032">
+      <div class="sai-task-header-row">
+        <span class="sai-task-id-badge">R42-T032</span>
+        <span class="sai-pr-num-pill">PR #62</span>
+      </div>
+
+      <span class="sai-category-tag">Split Leakage & Isolation</span>
+
+      <h3 class="sai-task-title">Prevent split leakage: Dropout vs batch-norm ablation – CIFAR-10</h3>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Code Modifications</span>
+        <ul class="sai-changes-list"><li class="sai-change-item">Created `course-labs/r42-t032/pipeline.py` with core leakage-free splitting implementation.</li><li class="sai-change-item">Added synthetic fixture in `course-labs/r42-t032/fixture_data.json` with declared record and group IDs.</li><li class="sai-change-item">Implemented unit tests in `course-labs/r42-t032/test_pipeline.py` verifying split disjointness and determinism.</li><li class="sai-change-item">Documented contract limits and group isolation rules in `course-labs/r42-t032/README.md`.</li><li class="sai-change-item">Saved test execution evidence in `work/R42-T032/check_results.json`.</li></ul>
+      </div>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Technical Rationale</span>
+        <div class="sai-rationale-box">Data leakage between training, validation, and evaluation splits causes severe optimistic bias in model benchmarks. Generating deterministic split manifests based on group IDs guarantees zero overlap between splits across repeated experiment runs.</div>
+      </div>
+
+      <div class="sai-verification-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>Verified: Passed local unittests & test fixture</span>
+      </div>
+
+      <div class="sai-task-footer">
+        <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/62" target="_blank" rel="noopener noreferrer" class="sai-pr-action-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          <span>View Pull Request #62</span>
+        </a>
+        <span class="sai-branch-pill">student/e26b07f0545/R42-T032</span>
+      </div>
+    </article>
+  
+
+    <article class="sai-task-card" id="task-r42-t033">
+      <div class="sai-task-header-row">
+        <span class="sai-task-id-badge">R42-T033</span>
+        <span class="sai-pr-num-pill">PR #63</span>
+      </div>
+
+      <span class="sai-category-tag">Baseline Benchmarking</span>
+
+      <h3 class="sai-task-title">Compare a minimal baseline: Variational autoencoder – Fashion-MNIST</h3>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Code Modifications</span>
+        <ul class="sai-changes-list"><li class="sai-change-item">Created `course-labs/r42-t033/pipeline.py` with deterministic baseline reconstruction logic (mean pixel projection).</li><li class="sai-change-item">Added synthetic fixture in `course-labs/r42-t033/fixture_data.json`.</li><li class="sai-change-item">Implemented unit tests in `course-labs/r42-t033/test_pipeline.py` comparing VAE reconstruction against baseline error.</li><li class="sai-change-item">Documented comparative evaluation criteria in `course-labs/r42-t033/README.md`.</li><li class="sai-change-item">Saved test execution evidence in `work/R42-T033/check_results.json`.</li></ul>
+      </div>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Technical Rationale</span>
+        <div class="sai-rationale-box">Complex neural architectures like VAEs can appear to train successfully while merely matching marginal pixel averages. Establishing an explicit trivial baseline confirms that latent representations learn genuine semantic structure over dataset statistics.</div>
+      </div>
+
+      <div class="sai-verification-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>Verified: Passed local unittests & test fixture</span>
+      </div>
+
+      <div class="sai-task-footer">
+        <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/63" target="_blank" rel="noopener noreferrer" class="sai-pr-action-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          <span>View Pull Request #63</span>
+        </a>
+        <span class="sai-branch-pill">student/e26b07f0545/R42-T033</span>
+      </div>
+    </article>
+  
+
+    <article class="sai-task-card" id="task-r42-t034">
+      <div class="sai-task-header-row">
+        <span class="sai-task-id-badge">R42-T034</span>
+        <span class="sai-pr-num-pill">PR #64</span>
+      </div>
+
+      <span class="sai-category-tag">Metric Verification</span>
+
+      <h3 class="sai-task-title">Verify the evaluation metric: Speech commands – audio CNN</h3>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Code Modifications</span>
+        <ul class="sai-changes-list"><li class="sai-change-item">Created `course-labs/r42-t034/pipeline.py` with standalone metric verification logic.</li><li class="sai-change-item">Added synthetic confusion matrix fixtures in `course-labs/r42-t034/fixture_data.json`.</li><li class="sai-change-item">Implemented unit tests in `course-labs/r42-t034/test_pipeline.py` covering unbalanced classes and zero-division cases.</li><li class="sai-change-item">Documented metric formulation and boundary conditions in `course-labs/r42-t034/README.md`.</li><li class="sai-change-item">Saved test execution evidence in `work/R42-T034/check_results.json`.</li></ul>
+      </div>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Technical Rationale</span>
+        <div class="sai-rationale-box">Off-the-shelf evaluation metrics can hide critical failures on skewed audio datasets. Writing explicit metric verification logic guarantees that minority voice command classes are fairly weighted and edge cases like missing predictions never throw unhandled exceptions.</div>
+      </div>
+
+      <div class="sai-verification-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>Verified: Passed local unittests & test fixture</span>
+      </div>
+
+      <div class="sai-task-footer">
+        <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/64" target="_blank" rel="noopener noreferrer" class="sai-pr-action-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          <span>View Pull Request #64</span>
+        </a>
+        <span class="sai-branch-pill">student/e26b07f0545/R42-T034</span>
+      </div>
+    </article>
+  
+
+    <article class="sai-task-card" id="task-r42-t035">
+      <div class="sai-task-header-row">
+        <span class="sai-task-id-badge">R42-T035</span>
+        <span class="sai-pr-num-pill">PR #65</span>
+      </div>
+
+      <span class="sai-category-tag">Deterministic Preprocessing</span>
+
+      <h3 class="sai-task-title">Make preprocessing explicit: SMS spam – LSTM</h3>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Code Modifications</span>
+        <ul class="sai-changes-list"><li class="sai-change-item">Created `course-labs/r42-t035/pipeline.py` with pure-Python tokenization and integer sequence encoding.</li><li class="sai-change-item">Added synthetic SMS fixtures in `course-labs/r42-t035/fixture_data.json`.</li><li class="sai-change-item">Implemented unit tests in `course-labs/r42-t035/test_pipeline.py` verifying identical preprocessing between train and inference.</li><li class="sai-change-item">Documented preprocessing stages and token rules in `course-labs/r42-t035/README.md`.</li><li class="sai-change-item">Saved test execution evidence in `work/R42-T035/check_results.json`.</li></ul>
+      </div>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Technical Rationale</span>
+        <div class="sai-rationale-box">Implicit or non-serialized text preprocessing causes severe train/serving skew when models are deployed. Making preprocessing stages explicit and verifiable ensures that raw strings are transformed identically during training and downstream inference.</div>
+      </div>
+
+      <div class="sai-verification-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>Verified: Passed local unittests & test fixture</span>
+      </div>
+
+      <div class="sai-task-footer">
+        <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/65" target="_blank" rel="noopener noreferrer" class="sai-pr-action-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          <span>View Pull Request #65</span>
+        </a>
+        <span class="sai-branch-pill">student/e26b07f0545/R42-T035</span>
+      </div>
+    </article>
+  
+
+    <article class="sai-task-card" id="task-r42-t036">
+      <div class="sai-task-header-row">
+        <span class="sai-task-id-badge">R42-T036</span>
+        <span class="sai-pr-num-pill">PR #66</span>
+      </div>
+
+      <span class="sai-category-tag">Smoke Testing & CI/CD</span>
+
+      <h3 class="sai-task-title">Add a bounded CPU smoke run: Malaria cell images – CNN</h3>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Code Modifications</span>
+        <ul class="sai-changes-list"><li class="sai-change-item">Created `course-labs/r42-t036/pipeline.py` with bounded forward-backward execution routines.</li><li class="sai-change-item">Added lightweight synthetic cell image tensors in `course-labs/r42-t036/fixture_data.json`.</li><li class="sai-change-item">Implemented unit tests in `course-labs/r42-t036/test_pipeline.py` asserting runtime finishes within 10 seconds.</li><li class="sai-change-item">Documented execution constraints and CPU resource bounds in `course-labs/r42-t036/README.md`.</li><li class="sai-change-item">Saved test execution evidence in `work/R42-T036/check_results.json`.</li></ul>
+      </div>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Technical Rationale</span>
+        <div class="sai-rationale-box">Automated continuous integration runners cannot afford long GPU training loops. A bounded CPU smoke run verifies that layers connect properly, shapes match, loss computes, and metrics update without requiring dedicated GPU infrastructure.</div>
+      </div>
+
+      <div class="sai-verification-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>Verified: Passed local unittests & test fixture</span>
+      </div>
+
+      <div class="sai-task-footer">
+        <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/66" target="_blank" rel="noopener noreferrer" class="sai-pr-action-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          <span>View Pull Request #66</span>
+        </a>
+        <span class="sai-branch-pill">student/e26b07f0545/R42-T036</span>
+      </div>
+    </article>
+  
+
+    <article class="sai-task-card" id="task-r42-t037">
+      <div class="sai-task-header-row">
+        <span class="sai-task-id-badge">R42-T037</span>
+        <span class="sai-pr-num-pill">PR #67</span>
+      </div>
+
+      <span class="sai-category-tag">Reproducibility & Metadata</span>
+
+      <h3 class="sai-task-title">Record reproducible configuration: Denoising autoencoder – MNIST</h3>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Code Modifications</span>
+        <ul class="sai-changes-list"><li class="sai-change-item">Created `course-labs/r42-t037/pipeline.py` implementing configuration schema enforcement and manifest recording.</li><li class="sai-change-item">Added reference configuration fixture in `course-labs/r42-t037/fixture_data.json`.</li><li class="sai-change-item">Implemented unit tests in `course-labs/r42-t037/test_pipeline.py` verifying bit-for-bit repeatability across identical seeds.</li><li class="sai-change-item">Documented hyperparameter serialization format in `course-labs/r42-t037/README.md`.</li><li class="sai-change-item">Saved test execution evidence in `work/R42-T037/check_results.json`.</li></ul>
+      </div>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Technical Rationale</span>
+        <div class="sai-rationale-box">Scientific reproducibility requires exact tracking of random noise seeds, hyperparameter combinations, and execution environments. A frozen configuration manifest ensures any researcher can reproduce identical training results.</div>
+      </div>
+
+      <div class="sai-verification-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>Verified: Passed local unittests & test fixture</span>
+      </div>
+
+      <div class="sai-task-footer">
+        <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/67" target="_blank" rel="noopener noreferrer" class="sai-pr-action-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          <span>View Pull Request #67</span>
+        </a>
+        <span class="sai-branch-pill">student/e26b07f0545/R42-T037</span>
+      </div>
+    </article>
+  
+
+    <article class="sai-task-card" id="task-r42-t038">
+      <div class="sai-task-header-row">
+        <span class="sai-task-id-badge">R42-T038</span>
+        <span class="sai-pr-num-pill">PR #68</span>
+      </div>
+
+      <span class="sai-category-tag">Error Analysis & Diagnostics</span>
+
+      <h3 class="sai-task-title">Explain an error case: GTZAN music genres – CNN</h3>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Code Modifications</span>
+        <ul class="sai-changes-list"><li class="sai-change-item">Created `course-labs/r42-t038/pipeline.py` with error explanation and misclassification diagnostic logic.</li><li class="sai-change-item">Added synthetic genre prediction fixture in `course-labs/r42-t038/fixture_data.json`.</li><li class="sai-change-item">Implemented unit tests in `course-labs/r42-t038/test_pipeline.py` validating correct identification of top confusion pairs.</li><li class="sai-change-item">Documented diagnostic output schema in `course-labs/r42-t038/README.md`.</li><li class="sai-change-item">Saved test execution evidence in `work/R42-T038/check_results.json`.</li></ul>
+      </div>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Technical Rationale</span>
+        <div class="sai-rationale-box">High top-level accuracy figures frequently mask systematic failures between acoustically similar genres (such as rock vs blues). Automated error case analysis illuminates model blind spots and provides clear actionable diagnostic logs for engineering improvements.</div>
+      </div>
+
+      <div class="sai-verification-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>Verified: Passed local unittests & test fixture</span>
+      </div>
+
+      <div class="sai-task-footer">
+        <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/68" target="_blank" rel="noopener noreferrer" class="sai-pr-action-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          <span>View Pull Request #68</span>
+        </a>
+        <span class="sai-branch-pill">student/e26b07f0545/R42-T038</span>
+      </div>
+    </article>
+  
+
+    <article class="sai-task-card" id="task-r42-t039">
+      <div class="sai-task-header-row">
+        <span class="sai-task-id-badge">R42-T039</span>
+        <span class="sai-pr-num-pill">PR #69</span>
+      </div>
+
+      <span class="sai-category-tag">Model Robustness & Invariance</span>
+
+      <h3 class="sai-task-title">Test an input perturbation: Chest X-ray pneumonia – CNN</h3>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Code Modifications</span>
+        <ul class="sai-changes-list"><li class="sai-change-item">Created `course-labs/r42-t039/pipeline.py` implementing permutation invariance testing and shape validation.</li><li class="sai-change-item">Added synthetic chest X-ray tensor fixtures in `course-labs/r42-t039/fixture_data.json`.</li><li class="sai-change-item">Implemented unit tests in `course-labs/r42-t039/test_pipeline.py` asserting output equivalence under record shuffle.</li><li class="sai-change-item">Documented robustness assumptions and contract limits in `course-labs/r42-t039/README.md`.</li><li class="sai-change-item">Saved test execution evidence in `work/R42-T039/check_results.json`.</li></ul>
+      </div>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Technical Rationale</span>
+        <div class="sai-rationale-box">In clinical imaging pipelines, model inference must remain mathematically invariant to batch item ordering or input reshuffling. Verifying order-invariance ensures predictions are purely sample-dependent and free from batch-state leakage.</div>
+      </div>
+
+      <div class="sai-verification-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>Verified: Passed local unittests & test fixture</span>
+      </div>
+
+      <div class="sai-task-footer">
+        <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/69" target="_blank" rel="noopener noreferrer" class="sai-pr-action-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          <span>View Pull Request #69</span>
+        </a>
+        <span class="sai-branch-pill">student/e26b07f0545/R42-T039</span>
+      </div>
+    </article>
+  
+
+    <article class="sai-task-card" id="task-r42-t040">
+      <div class="sai-task-header-row">
+        <span class="sai-task-id-badge">R42-T040</span>
+        <span class="sai-pr-num-pill">PR #70</span>
+      </div>
+
+      <span class="sai-category-tag">Serialization & Security</span>
+
+      <h3 class="sai-task-title">Define a saved-pipeline interface: Image colourisation – autoencoder</h3>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Code Modifications</span>
+        <ul class="sai-changes-list"><li class="sai-change-item">Created `course-labs/r42-t040/pipeline.py` implementing safe JSON parameter serialization and reload contracts.</li><li class="sai-change-item">Added synthetic model weight fixture in `course-labs/r42-t040/fixture_data.json`.</li><li class="sai-change-item">Implemented unit tests in `course-labs/r42-t040/test_pipeline.py` asserting numerical agreement within 1e-6.</li><li class="sai-change-item">Documented interface contracts and security considerations in `course-labs/r42-t040/README.md`.</li><li class="sai-change-item">Saved test execution evidence in `work/R42-T040/check_results.json`.</li></ul>
+      </div>
+
+      <div class="sai-block-section">
+        <span class="sai-block-label">Technical Rationale</span>
+        <div class="sai-rationale-box">Python pickle serialization presents extreme remote-code execution vulnerabilities when loading weights from unverified sources. Enforcing a safe JSON schema contract eliminates arbitrary code execution risks while maintaining exact numerical prediction fidelity.</div>
+      </div>
+
+      <div class="sai-verification-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>Verified: Passed local unittests & test fixture</span>
+      </div>
+
+      <div class="sai-task-footer">
+        <a href="https://github.com/S-AI-Projects/DL-Simplified/pull/70" target="_blank" rel="noopener noreferrer" class="sai-pr-action-btn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          <span>View Pull Request #70</span>
+        </a>
+        <span class="sai-branch-pill">student/e26b07f0545/R42-T040</span>
+      </div>
+    </article>
+  
+</div>
+</div>
+</section>
+
+    <!-- 04: TECHNICAL PROJECTS (SELECTED EXHIBITION) -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        
+        <div class="editorial-section-header">
+          <span class="section-issue-tag">04 // EXHIBITION</span>
+          <h2 class="section-editorial-title">SELECTED WORKS & ARCHIVES</h2>
+          <div class="section-title-rule"></div>
+          <p class="section-editorial-desc">
+            Detailed technical overviews of original software engineering projects, covering problem statements, architecture, tech stacks, and source repositories.
+          </p>
+        </div>
+
+        <div class="exhibition-gallery-grid" id="featuredProjectsGrid">
+
+    <article class="exhibition-card">
+      <div class="exhibit-top-row">
+        <span class="exhibit-index-badge">PROJECT 01</span>
+        <span class="exhibit-status-stamp exhibit-status-live">Featured / Open Source</span>
+      </div>
+
+      <h3 class="exhibit-title">minigit — Pure Python Git Implementation from Scratch</h3>
+
+      <div class="exhibit-section-block">
+        <span class="exhibit-label">Problem Statement</span>
+        <p class="exhibit-text">Understanding version control requires looking past high-level abstractions. Git's internal plumbing (SHA-1 hashing, loose object stores, tree graphs, and staging indexes) is often treated as a black box. The engineering objective was to implement a fully functional Git from scratch in pure Python with zero third-party dependencies, creating specification-compliant Git objects that can be directly read by the official Git binary.</p>
+      </div>
+
+      <div class="exhibit-section-block">
+        <span class="exhibit-label">Solution Architecture</span>
+        <p class="exhibit-text">Architected a modular systems codebase mirroring Git's object model: content-addressable storage with SHA-1 hashing and zlib compression (.minigit/objects); binary index file parser and serializer to stage changes; tree graph builder translating directory structures into hierarchical trees; and standard porcelain CLI commands (init, hash-object, cat-file, add, commit) verified by running `GIT_DIR=.minigit git log`.</p>
+      </div>
+
+      <div class="exhibit-section-block">
+        <span class="exhibit-label">Individual Contribution</span>
+        <p class="exhibit-text">Solo architect and engineer. Designed and built the complete object store, binary index staging mechanism, commit DAG construction, CLI commands, and automated pytest validation suite.</p>
+      </div>
+
+      <div class="exhibit-tech-tags"><span class="exhibit-tag-pill">Python 3.10+</span><span class="exhibit-tag-pill">SHA-1 / hashlib</span><span class="exhibit-tag-pill">zlib</span><span class="exhibit-tag-pill">struct</span><span class="exhibit-tag-pill">pytest</span><span class="exhibit-tag-pill">POSIX CLI</span></div>
+
+      <div class="exhibit-takeaway-block"><strong>Key Takeaway:</strong> Mastered low-level binary data serialization, content-addressable hashing, acyclic directed graph traversal, and building production-grade developer tooling.</div>
+
+      <div class="exhibit-actions-row">
+        <a href="https://github.com/vickeychaudhary855-art/minigit" target="_blank" rel="noopener noreferrer" class="btn-exhibit-action btn-exhibit-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          <span>View Repository</span>
+        </a>
+        <a href="https://github.com/vickeychaudhary855-art/minigit#readme" target="_blank" rel="noopener noreferrer" class="btn-exhibit-action btn-exhibit-secondary"><span>Documentation ↗</span></a>
+      </div>
+    </article>
+  
+
+    <article class="exhibition-card">
+      <div class="exhibit-top-row">
+        <span class="exhibit-index-badge">PROJECT 02</span>
+        <span class="exhibit-status-stamp exhibit-status-live">Featured / Interactive</span>
+      </div>
+
+      <h3 class="exhibit-title">Perplexity AI Bigram Keyboard & Statistical Language Model</h3>
+
+      <div class="exhibit-section-block">
+        <span class="exhibit-label">Problem Statement</span>
+        <p class="exhibit-text">Mobile and virtual typing assistants require instantaneous next-word suggestions and text refinement without incurring round-trip network delays and cloud API costs on every single keystroke. The goal was to build a real client-side statistical language model capable of zero-latency, on-device probability estimation and intelligent text generation.</p>
+      </div>
+
+      <div class="exhibit-section-block">
+        <span class="exhibit-label">Solution Architecture</span>
+        <p class="exhibit-text">Engineered an in-browser n-gram statistical language model trained on text corpora with Laplace-smoothed conditional probability distributions: P(w2|w1) = (Count(w1,w2)+α)/(Count(w1)+α×V). Integrated a 3-level hybrid prediction engine (trigram → bigram → unigram fallback), real-time autocorrect using Levenshtein edit distance, an AI writing assistant suite (rephrase, grammar check, expand, shorten), and a live model diagnostic dashboard rendering vocabulary distributions.</p>
+      </div>
+
+      <div class="exhibit-section-block">
+        <span class="exhibit-label">Individual Contribution</span>
+        <p class="exhibit-text">Solo architect and developer. Implemented the mathematical tokenization pipeline, conditional probability matrices, suggestion ranking algorithms, and responsive Gboard-inspired touch keyboard UI in React and TypeScript.</p>
+      </div>
+
+      <div class="exhibit-tech-tags"><span class="exhibit-tag-pill">React 19</span><span class="exhibit-tag-pill">TypeScript 5.6</span><span class="exhibit-tag-pill">Tailwind CSS 3.4</span><span class="exhibit-tag-pill">Vite 6</span><span class="exhibit-tag-pill">Statistical NLP</span></div>
+
+      <div class="exhibit-takeaway-block"><strong>Key Takeaway:</strong> Deepened practical mastery of statistical language modeling, probabilistic matrix estimation, client-side state performance, and responsive UI craft.</div>
+
+      <div class="exhibit-actions-row">
+        <a href="https://github.com/vickeychaudhary855-art/perplexity_bigram" target="_blank" rel="noopener noreferrer" class="btn-exhibit-action btn-exhibit-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          <span>View Repository</span>
+        </a>
+        <a href="https://github.com/vickeychaudhary855-art/perplexity_bigram#readme" target="_blank" rel="noopener noreferrer" class="btn-exhibit-action btn-exhibit-secondary"><span>Documentation ↗</span></a>
+      </div>
+    </article>
+  
+
+    <article class="exhibition-card">
+      <div class="exhibit-top-row">
+        <span class="exhibit-index-badge">PROJECT 03</span>
+        <span class="exhibit-status-stamp ">Course Labs / Open Source</span>
+      </div>
+
+      <h3 class="exhibit-title">DL-Simplified: Deep Learning Verification & Data Contract Suite</h3>
+
+      <div class="exhibit-section-block">
+        <span class="exhibit-label">Problem Statement</span>
+        <p class="exhibit-text">Production machine learning repositories frequently suffer from unvalidated input formats, split data leakage, non-deterministic random seeds, and unsafe pickle serialization during deployment. The objective was to design verifiable, CPU-bounded pipelines with strict data contracts across 10 diverse machine learning tasks.</p>
+      </div>
+
+      <div class="exhibit-section-block">
+        <span class="exhibit-label">Solution Architecture</span>
+        <p class="exhibit-text">Developed 10 standalone Python lab components under `course-labs/r42-t031` through `r42-t040` in S-AI-Projects/DL-Simplified. Enforced strict schema contracts, deterministic split generation, synthetic test fixtures, baseline benchmarking, invariant perturbation tests, and safe JSON parameter serialization with unit tests guaranteeing numerical prediction fidelity within 1e-6 tolerance.</p>
+      </div>
+
+      <div class="exhibit-section-block">
+        <span class="exhibit-label">Individual Contribution</span>
+        <p class="exhibit-text">Authored all 10 task implementations, synthetic fixtures, test suites, and documentation across tasks R42-T031 through R42-T040 as part of course pull request contributions.</p>
+      </div>
+
+      <div class="exhibit-tech-tags"><span class="exhibit-tag-pill">Python 3</span><span class="exhibit-tag-pill">PyTorch</span><span class="exhibit-tag-pill">unittest</span><span class="exhibit-tag-pill">JSON Schema</span><span class="exhibit-tag-pill">Data Validation</span><span class="exhibit-tag-pill">Git Workflow</span></div>
+
+      <div class="exhibit-takeaway-block"><strong>Key Takeaway:</strong> Solidified production practices in machine learning engineering, data isolation, automated regression testing, and collaborative open-source workflows.</div>
+
+      <div class="exhibit-actions-row">
+        <a href="https://github.com/S-AI-Projects/DL-Simplified/pulls?q=is:pr+author:vickeychaudhary855-art" target="_blank" rel="noopener noreferrer" class="btn-exhibit-action btn-exhibit-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          <span>View Repository</span>
+        </a>
+        <a href="https://github.com/S-AI-Projects/DL-Simplified" target="_blank" rel="noopener noreferrer" class="btn-exhibit-action btn-exhibit-secondary"><span>Documentation ↗</span></a>
+      </div>
+    </article>
+  
+</div>
+</div>
+</section>
+
+    <!-- 05: ACHIEVEMENTS & MILESTONES -->
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        
+        <div class="editorial-section-header">
+          <span class="section-issue-tag">05 // DISTINCTIONS</span>
+          <h2 class="section-editorial-title">VERIFIED ACHIEVEMENTS & MILESTONES</h2>
+          <div class="section-title-rule"></div>
+          <p class="section-editorial-desc">
+            Verified academic selection, open-source milestones, and technical distinctions with completion dates and public proof links.
+          </p>
+        </div>
+
+        <div class="achievements-editorial-grid" id="achievementsGrid">
+
+  <div class="achievement-monograph-card">
+    <div class="achievement-card-meta-row">
+      <span class="achievement-index-num">DISTINCTION // 01</span>
+      <span class="achievement-date-badge">November 2026</span>
+    </div>
+    <span class="achievement-category-tag">Open Source Engineering</span>
+    <h3 class="achievement-card-title">S&AI Open-Source Engineering Milestone (10 Pull Requests)</h3>
+    <p class="achievement-card-detail">Authored and submitted 10 comprehensive pull requests (Tasks R42-T031 to R42-T040) for S-AI-Projects/DL-Simplified, covering data contracts, split leakage prevention, CPU smoke runs, and model serialization.</p>
+    <a href="https://github.com/S-AI-Projects/DL-Simplified/pulls?q=is:pr+author:vickeychaudhary855-art" target="_blank" rel="noopener noreferrer" class="achievement-verify-btn"><span>Verify Milestone ↗</span></a>
+  </div>
+
+
+  <div class="achievement-monograph-card">
+    <div class="achievement-card-meta-row">
+      <span class="achievement-index-num">DISTINCTION // 02</span>
+      <span class="achievement-date-badge">October 2026</span>
+    </div>
+    <span class="achievement-category-tag">Open Source Systems</span>
+    <h3 class="achievement-card-title">Hello FOSS 2026 Open-Source Contributor (minigit)</h3>
+    <p class="achievement-card-detail">Engineered minigit, an educational Git implementation written in pure Python that creates valid Git objects readable by official Git, accepted as an open-source project under Hello FOSS 2026.</p>
+    <a href="https://github.com/vickeychaudhary855-art/minigit" target="_blank" rel="noopener noreferrer" class="achievement-verify-btn"><span>Verify Milestone ↗</span></a>
+  </div>
+
+
+  <div class="achievement-monograph-card">
+    <div class="achievement-card-meta-row">
+      <span class="achievement-index-num">DISTINCTION // 03</span>
+      <span class="achievement-date-badge">August 2026</span>
+    </div>
+    <span class="achievement-category-tag">Academic Selection</span>
+    <h3 class="achievement-card-title">Academic Admission & Merit Selection — Newton School of Technology</h3>
+    <p class="achievement-card-detail">Selected into the competitive B.Tech in Computer Science & Technology program (Class of 2030) at Newton School of Technology (ADPU) through entrance examinations evaluating algorithmic and quantitative skills.</p>
+    <a href="https://www.newtonschool.co/" target="_blank" rel="noopener noreferrer" class="achievement-verify-btn"><span>Verify Milestone ↗</span></a>
+  </div>
+
+</div>
+</div>
+</section>
+
+    <!-- 06: EDUCATION SECTION -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        
+        <div class="editorial-section-header">
+          <span class="section-issue-tag">06 // ACADEMICS</span>
+          <h2 class="section-editorial-title">EDUCATION</h2>
+          <div class="section-title-rule"></div>
+        </div>
+
+        <div class="academics-curated-card">
+          <div class="academics-cap-icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+
+          <div class="academics-content-body" id="educationCardContent">
+            <h3 class="academics-degree-title">Bachelor of Technology (B.Tech) — Computer Science & Technology</h3>
+            <h4 class="academics-institution-name">Newton School of Technology, Ajeenkya DY Patil University</h4>
+            
+            <div class="academics-meta-badges-row">
+              <span class="academics-meta-badge">
+                Location: <strong>Pune, Maharashtra, India</strong>
+              </span>
+              <span class="academics-meta-badge">
+                Graduation: <strong>2030 (Expected: May 2030)</strong>
+              </span>
+              <span class="academics-meta-badge">
+                URN / Enrollment No: <strong>E26B07F0545</strong>
+              </span>
+            </div>
+
+            <p class="academics-body-note">
+              Undergraduate curriculum covering data structures, algorithmic problem solving, computer architecture, artificial intelligence, and software engineering methodology.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 07: CONTACT SECTION (COLOPHON & INQUIRIES) -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        
+        <div class="editorial-section-header">
+          <span class="section-issue-tag">07 // INQUIRIES</span>
+          <h2 class="section-editorial-title">LET’S TALK CODE & ARCHITECTURE</h2>
+          <div class="section-title-rule"></div>
+          <p class="section-editorial-desc">
+            Functional communication channels for engineering opportunities, technical discussions, or open-source collaboration.
+          </p>
+        </div>
+
+        <div class="contact-hub-sheet">
+          <div class="contact-sheet-header">
+            <div class="contact-profile-monogram">VC</div>
+            <div class="contact-profile-meta">
+              <h3 class="contact-name-bold">Vickey Chaudhary</h3>
+              <span class="contact-role-strap">Aspiring Software Engineer & Developer</span>
+              <span class="contact-affil-sub">Newton School of Technology • Ajeenkya DY Patil University, Pune (Class of 2030)</span>
+            </div>
+          </div>
+
+          <!-- Email Display & Action Box -->
+          <div class="email-inquiry-box">
+            <div>
+              <span class="email-label-strap">PRIMARY PROFESSIONAL EMAIL</span>
+              <div class="email-address-display" id="emailText">vickeychaudhary855@gmail.com</div>
+            </div>
+
+            <div class="email-actions-group">
+              <a href="mailto:vickeychaudhary855@gmail.com" class="btn btn-solid-ink" id="emailMeBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>Email Me</span>
+              </a>
+
+              <button type="button" class="btn btn-outlined-ink" id="copyEmailBtn" aria-label="Copy email address to clipboard">
+                <svg class="copy-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                <svg class="check-icon hidden" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0F38E8" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span id="copyBtnText">Copy Address</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Toast Feedback -->
+          <div class="toast-message" id="toastMessage" role="status" aria-live="polite">
+            Email copied to clipboard!
+          </div>
+
+          <!-- Direct Channels -->
+          <div class="channels-list-wrap">
+            <span class="channels-title-strap">DIRECT PROFILES & COMMUNICATION</span>
+            <div class="channels-cards-grid">
+              
+              <!-- GitHub (Course Verified Handle) -->
+              <a href="https://github.com/vickeychaudhary855-art" target="_blank" rel="noopener noreferrer" class="channel-entry-card" aria-label="Visit GitHub Profile">
+                <div class="channel-card-left">
+                  <div class="channel-icon-pill">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                  </div>
+                  <div class="channel-info-stack">
+                    <span class="channel-title-bold">GitHub (Course Account)</span>
+                    <span class="channel-sub-detail">@vickeychaudhary855-art</span>
+                  </div>
+                </div>
+                <span class="channel-arrow-action">↗</span>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/vickey-chaudhary-796892423/" target="_blank" rel="noopener noreferrer" class="channel-entry-card" aria-label="Connect on LinkedIn">
+                <div class="channel-card-left">
+                  <div class="channel-icon-pill">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                      <rect x="2" y="9" width="4" height="12"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                  </div>
+                  <div class="channel-info-stack">
+                    <span class="channel-title-bold">LinkedIn</span>
+                    <span class="channel-sub-detail">in/vickey-chaudhary</span>
+                  </div>
+                </div>
+                <span class="channel-arrow-action">↗</span>
+              </a>
+
+              <!-- WhatsApp -->
+              <a href="https://wa.me/919216856536" target="_blank" rel="noopener noreferrer" class="channel-entry-card" aria-label="Chat on WhatsApp">
+                <div class="channel-card-left">
+                  <div class="channel-icon-pill">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                  </div>
+                  <div class="channel-info-stack">
+                    <span class="channel-title-bold">WhatsApp Direct</span>
+                    <span class="channel-sub-detail">+91 9216856536</span>
+                  </div>
+                </div>
+                <span class="channel-arrow-action">↗</span>
+              </a>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Colophon Footer -->
+  <footer class="footer-editorial">
+    <div class="container footer-inner">
+      <div class="footer-col-left">
+        <div class="footer-brand-monogram">VC</div>
+        <p class="footer-monograph-copy">
+          Personal Monograph & Verified Academic Portfolio of Vickey Chaudhary.<br>
+          Newton School of Technology • Ajeenkya DY Patil University, Pune (Class of 2030).
+        </p>
+      </div>
+
+      <div class="footer-col-right">
+        <div class="footer-links-row">
+          <a href="#home">Cover</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#sai-contributions">S&AI Contributions</a>
+          <a href="#projects">Projects</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-colophon-strap">
+          <span>EDITION 2026 // PUNE, INDIA</span>
+          <span>•</span>
+          <span>URN: E26B07F0545</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
