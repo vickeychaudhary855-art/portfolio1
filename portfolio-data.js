@@ -49,9 +49,9 @@ const PORTFOLIO_DATA = {
   about: {
     heading: "Academic Background, Focus & Objectives",
     badge: "01 // ABOUT ME",
-    lead: "I am a first-year undergraduate student pursuing a Bachelor of Technology (B.Tech) in Computer Science & Technology (Class of 2026–2030, Enrollment No: E26B07F0545) at Newton School of Technology, Ajeenkya DY Patil University, Pune.",
+    lead: "Originally from Jaipur, Rajasthan, I am a first-year undergraduate student pursuing a Bachelor of Technology (B.Tech) in Computer Science & Technology (Class of 2026–2030, Enrollment No: E26B07F0545) at Newton School of Technology, Ajeenkya DY Patil University, Pune.",
     paragraphs: [
-      "I am a first-year undergraduate student pursuing a Bachelor of Technology (B.Tech) in Computer Science & Technology (Class of 2026–2030, Enrollment No: E26B07F0545) at Newton School of Technology, Ajeenkya DY Patil University, Pune.",
+      "Originally from Jaipur, Rajasthan, I am a first-year undergraduate student pursuing a Bachelor of Technology (B.Tech) in Computer Science & Technology (Class of 2026–2030, Enrollment No: E26B07F0545) at Newton School of Technology, Ajeenkya DY Patil University, Pune.",
       "My technical focus centers on systems programming, Python and TypeScript development, algorithmic problem solving, and building data validation and reproducibility pipelines for machine learning workflows.",
       "Through hands-on open-source contributions—including authoring 10 deep learning verification pipelines in the S&AI ecosystem—I build reliable, reproducible software and peeled back abstractions like Git internals and n-gram language models from scratch.",
       "My professional objective is to secure software engineering internships and technical roles where I can contribute to backend systems, developer tooling, and applied machine learning infrastructure."
